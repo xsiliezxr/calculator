@@ -1,0 +1,106 @@
+/* 
+    Created on : 16/03/2025, 23:36:13
+    Author     : Angel SIliezar
+*/
+
+/*FONDO*/
+#anchorPBackground{
+    -fx-background-color: #f6f8f1;
+    -fx-background-radius: 55px;
+    -fx-effect: innershadow(gaussian,rgba(109, 110, 106,0.85),25,0.75,0,0);
+}
+
+TextField,#blResult,#lblTittle{
+    -fx-background-color: transparent;
+    -fx-font-size: 30px;
+    -fx-font-family: "Segoe UI Ligth";
+}
+
+#lblTittle{
+    -fx-font-size: 15px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #4f7d5d;
+}
+
+#anchorPData{
+    -fx-background-color: rgba(162, 163, 158,0.2);
+    -fx-background-radius: 12px;
+}
+
+/*BOTONES*/
+Button{
+    -fx-font-size: 20px;
+    -fx-text-fill: white;
+    -fx-font-family: "Segoe UI Ligth";
+    -fx-border-radius : 20px;
+    -fx-border-color: rgba(79, 125, 93,0.7);
+    -fx-border-width: 3px;
+    -fx-background-radius: 22px;
+    -fx-background-color: linear-gradient(to top, #34533E,#4f7d5d);
+}
+
+Button:hover{
+    -fx-background-color: linear-gradient(to top,#4f7d5d,#8cc090);
+    -fx-text-fill : #040912;
+}
+
+Button:pressed, Button:armed{
+    -fx-background-color: #4f7d5d;
+    -fx-translate-y: 2px;
+    -fx-text-fill : #040912;
+}
+
+/*BOTONES DE FUNCION*/
+.function-button{
+    -fx-background-color: transparent;
+    -fx-font-size: 15px;
+    -fx-border-color: transparent;
+    -fx-text-fill: black;
+}
+
+.function-button:hover{
+    -fx-background-color:rgba(162, 163, 158,0.2);
+}
+
+.function-button:pressed, .specialarmed{
+    -fx-background-color: rgba(162, 163, 158,0.3);
+    -fx-translate-y: 2px;
+}
+
+
+/*BOTONES ESPECIALES*/
+.special-button{
+    -fx-background-color: linear-gradient(to top,#018031,#55b589);
+    -fx-border-color: rgba(0, 152, 70,0.7);
+}
+
+.special-button:hover{
+    -fx-background-color: linear-gradient(to top,#018031,#1DB954);
+}
+
+.special-button:pressed, .special-button:armed{
+    -fx-background-color:#018031;
+}
+
+.cientific-button{
+    -fx-background-color: linear-gradient(to top, #C39E67,#b77a1f);
+    -fx-background-radius: 42px;
+    -fx-border-radius: 40px;
+    -fx-border-color: #eecfa1;
+    -fx-font-size: 15px;
+}
+
+.cientific-button:hover{
+    -fx-background-color: linear-gradient(to top, #C39E67,#b77a1f);
+}
+
+.cientific-button:pressed{
+    -fx-translate-y: 2px;
+}
+
+/*Label de error*/
+#lblError{
+    -fx-text-fill: red;
+    -fx-font-size: 25px;
+}
+
